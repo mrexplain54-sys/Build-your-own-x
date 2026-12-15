@@ -68,6 +68,7 @@ docker run -d \
   --publish "${host}:${port}:5678" \
   --env-file "$env_file" \
   --env DB_TYPE=postgresdb \
+  --env DB_POSTGRESDB_SSL_REJECT_UNAUTHORIZED=false \
   --env "WEBHOOK_URL=${public_url}/" \
   --env "N8N_EDITOR_BASE_URL=${public_url}/" \
   --volume n8n_data:/home/node/.n8n \
